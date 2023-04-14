@@ -73,7 +73,7 @@ https://youtu.be/NAhEc6iEmNk
 # Paper Shredder
 ![Paper Shredder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBYgRJrtT98JjnzRpLhr-O2poGHVlPS6TNBQ&usqp=CAU)
 
-![WhatsApp Image 2023-04-14 at 15 20 45](https://user-images.githubusercontent.com/130586744/232014172-80dbd01a-03ac-46d1-88d4-dc75739e6b20.jpg)
+![Shredder](https://user-images.githubusercontent.com/130586744/232014172-80dbd01a-03ac-46d1-88d4-dc75739e6b20.jpg)
 
 
 # Mechanism
