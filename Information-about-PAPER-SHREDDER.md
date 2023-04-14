@@ -58,5 +58,8 @@ https://youtu.be/NAhEc6iEmNk
 ![mechanism](https://eandt.theiet.org/media/5217/office-shredder.jpg?anchor=center&mode=crop&width=800&rnd=131576362680000000)
 
 
-
+# Reference:
+1. https://youtu.be/NAhEc6iEmNk
+1. https://youtu.be/oCsPab28waU
+1. https://youtu.be/FGfoy8fWTc8
 
