@@ -20,17 +20,21 @@ https://youtu.be/NAhEc6iEmNk
 ***
 
 2.  Eco-Friendly :- 
+
      Shredding paper reduces the volume of paper waste. Shredded paper tends to take up less volume in your paper recycle as much, compost or packing m   
      material, reducing waste.
 ***
 3. Organization :- 
+
      Minimize paper clutter in your office! By shredding paper regularly, you keep this clutter on your desk or in cabinets to a minimum. Many 
      documents are more secure being stored digitally.
 ***
 4. Peace Of Mind :- 
+
     Having an on site shredder can add confidence that documents are in fact being shredded and information is being disposed of properly.
 ***
 5. Cost-Effective :- 
+
     Paper shredders are an inexpensive way to protect your business from data theft and protect yourself from potential legal fees.
 
 
