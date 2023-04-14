@@ -39,27 +39,35 @@ https://youtu.be/NAhEc6iEmNk
 
 # What all components & sub-components are needed for atomistic paper shredder ?
 1. Motor:- 
-This is the primary power source that drives the shredder's blades.
+
+   This is the primary power source that drives the shredder's blades.
 ***
 
 2. Blades:- 
- The blades are the primary cutting components that physically shred the paper into small particles.
+
+   The blades are the primary cutting components that physically shred the paper into small particles.
 ***
 
 3. Paper feed mechanism:-
- This component is responsible for feeding paper into the shredder's blades. It typically consists of a slot or opening where the paper is inserted, and a set of rollers or gears that pull the paper into the shredding mechanism.
+
+   This component is responsible for feeding paper into the shredder's blades. It typically consists of a slot or opening where the paper is inserted, 
+   and a set of rollers or gears that pull the paper into the shredding mechanism.
 ***
 
 4. Shredding mechanism:-
- This component houses the shredder's blades and controls their movement. It also contains the receptacle where shredded paper is collected.
+
+   This component houses the shredder's blades and controls their movement. It also contains the receptacle where shredded paper is collected.
 ***
 
 5. Power supply:-
- This component provides power to the motor and other components. It may be built-in or external, and may be powered by batteries or a standard electrical outlet.
+
+   This component provides power to the motor and other components. It may be built-in or external, and may be powered by batteries or a standard 
+   electrical outlet.
 ***
 
 6. User interface:-
- This component provides the user with control over the shredder's operation, and may include buttons, switches, or a touch screen interface.
+
+    This component provides the user with control over the shredder's operation, and may include buttons, switches, or a touch screen interface.
 
 
 # Paper Shredder
