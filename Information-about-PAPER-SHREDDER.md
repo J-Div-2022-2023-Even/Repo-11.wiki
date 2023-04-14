@@ -50,3 +50,13 @@ https://youtu.be/NAhEc6iEmNk
 
 1. User interface: This component provides the user with control over the shredder's operation, and may include buttons, switches, or a touch screen interface.
 
+
+# Paper Shredder
+![Paper Shredder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBYgRJrtT98JjnzRpLhr-O2poGHVlPS6TNBQ&usqp=CAU)
+
+# Mechanism
+![mechanism](https://eandt.theiet.org/media/5217/office-shredder.jpg?anchor=center&mode=crop&width=800&rnd=131576362680000000)
+
+
+
+
