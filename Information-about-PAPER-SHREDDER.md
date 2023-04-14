@@ -1,10 +1,13 @@
 # What is a paper shredder??
 A machine or other device for shredding.
 
+# History of paper shredder!?
+Adolf Ehinger's paper shredder, based on a hand-crank pasta maker, was the first to be manufactured in 1935 in Germany. Supposedly he created a shredding machine to shred his anti-Nazi leaflets to avoid the inquiries of the authorities.
+
 # What is the purpose of using paper shredder??
 A shredder, shredding machine or document shredder is a mechanical device for cutting paper and other media which contain information into fragments so small that the information can no longer be retrieved. How to use a shredder? The ultimate aim is the secure destruction of sensitive personal or business data.
 
-# Working of PAPER SHREDDER??
+# Working of a PAPER SHREDDER??
 A paper shredder use a 2x rutting blade to achieve the desired paper cutting. The blades are driven by a dc motor. The dc motor is attached to the blades through a bearing arrangement for high stability. The motor is used to drive one blade which in turn drives the other blade using an equal gear mechanism. 
 
 https://youtu.be/NAhEc6iEmNk
