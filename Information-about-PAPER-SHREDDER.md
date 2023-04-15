@@ -58,7 +58,7 @@ As well as speed and capacity, the other feature you should think about when buy
    dust
 ***
 
-###For individual or family shredding, the most useful shredder will be a smaller model. However, if you start upping the amount you’re getting rid of, you’ll have to empty the bin a lot. If you have an idea of quantity, you can decide on the right shredder for home use.
+For individual or family shredding, the most useful shredder will be a smaller model. However, if you start upping the amount you’re getting rid of, you’ll have to empty the bin a lot. If you have an idea of quantity, you can decide on the right shredder for home use.
 
 1. ### Compact shredder
    These personal shredders destroy about 50 sheets a day. The best compact shredder is one you can store away when not in use. 
