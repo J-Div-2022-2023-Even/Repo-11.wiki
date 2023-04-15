@@ -117,18 +117,24 @@ P-7 | 15,000 particles | Highest level of precaution – strictly confidential d
 # What safety features should my shredder have??
 Alongside the performance and security rating of your shredder, you’ll also want to make sure you’re purchasing a safe model. Here are a few of the key features to look out for when purchasing a shredder.
 
-1.Auto-start/stop. This feature means that as soon as you feed paper into the shredder, it will begin to cut it into strips. For auto-stop, as soon as 
+1.### Auto-start/stop.
+  This feature means that as soon as you feed paper into the shredder, it will begin to cut it into strips. For auto-stop, as soon as 
   a jam is detected, the shredder will cease from trying to chew up any more paper.
 
-2.Reverse. This sends the shredders razors backwards – particularly handy if you’re trying to unblock a jam.
+2.### Reverse.
+  This sends the shredders razors backwards – particularly handy if you’re trying to unblock a jam.
 
-3.Bin safety flap. A clever addition to any shredder, the bin safely flap stops anything that shouldn’t be getting shredded when the bin is too full.
+3.### Bin safety flap.
+  A clever addition to any shredder, the bin safely flap stops anything that shouldn’t be getting shredded when the bin is too full.
 
-4.Bin top interlock. This feature will only allow the shredder to work when the bin section is attached.
+4.### Bin top interlock.
+  This feature will only allow the shredder to work when the bin section is attached.
 
-5.Overheat cut-off. As soon as the shredder gets too hot, the power will cut out.
+5.### Overheat cut-off. 
+  As soon as the shredder gets too hot, the power will cut out.
 
-6.Pin lock. Using a passcode, you’ll have to type in a pin to use or access the waste bin of the shredder. A good security measure to keep your 
+6.### Pin lock. 
+  Using a passcode, you’ll have to type in a pin to use or access the waste bin of the shredder. A good security measure to keep your 
   clippings out of the wrong hands
 ***
 
