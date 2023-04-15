@@ -42,11 +42,10 @@ https://youtu.be/NAhEc6iEmNk
 As well as speed and capacity, the other feature you should think about when buying your shredder is the type of cut. Here are the four main types of shredders, depending on the level of security you require.
 
 1. ### Strip cut shredders
-       These cut documents into strips, providing basic document security.
+   These cut documents into strips, providing basic document security.
 
 2. ### Cross cut shredders. 
-       These are the best shredder for home and office use, slicing documents in two directions to make them more difficult to re- 
-       assemble and read.
+   These are the best shredder for home and office use, slicing documents in two directions to make them more difficult to re-assemble and read.
 
 3. ### Micro cut shredders
    These are similar to a cross cut shredder, but with a more thorough shred. They do as their name suggests – cut up pieces 
