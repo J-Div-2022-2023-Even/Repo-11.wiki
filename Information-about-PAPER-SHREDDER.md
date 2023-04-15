@@ -12,7 +12,7 @@ A paper shredder use a 2x rutting blade to achieve the desired paper cutting. Th
 
 https://youtu.be/NAhEc6iEmNk
 
-# Why every business ??
+# Why every business should have a paper shredder??
 1.  Protection :-  
       You never be too safe when it comes to your personal  information. Physical documents can leave your business, employees and customers vulnerable 
       towards identity theft. Before you dispose of sensitive documents with important information in the recycle bin, it is recommended to shred the 
@@ -36,6 +36,19 @@ https://youtu.be/NAhEc6iEmNk
 5. Cost-Effective :- 
 
     Paper shredders are an inexpensive way to protect your business from data theft and protect yourself from potential legal fees.
+
+
+Level of security | Approx. shredded pieces per A4 sheet | Best suited for
+-- | -- | --
+P-1 | 36 strips | Basic documents
+P-2 | 75 strips | Most suitable for home use, everyday paper
+P-3 | 312 particles | Confidential documents – difficult to assemble and read
+P-4 | 421 particles | Confidential documents – extremely difficult to assemble
+P-5 | 2,000 particles | Highly confidential documents – virtually impossible to assemble
+P-6 | 6,000 particles | Highly secure documents – i.e. government/federal information
+P-7 | 15,000 particles | Highest level of precaution – strictly confidential documents
+
+
 
 # What all components & sub-components are needed for atomistic paper shredder ?
 1. Motor:- 
