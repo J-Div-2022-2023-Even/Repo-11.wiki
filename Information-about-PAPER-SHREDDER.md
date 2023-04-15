@@ -1,5 +1,5 @@
 # What is a paper shredder??
-A machine or other device for shredding.
+A paper shredder is a mechanical device used to cut paper into small strips or confetti-like pieces to prevent unauthorized access to sensitive or confidential information. Paper shredders come in various sizes, from small desktop models suitable for home or personal use, to larger industrial models used in offices or other commercial settings. They typically use electric motors to power rotating blades that cut the paper into small pieces. Some models can also shred other materials, such as credit cards, CDs, or DVDs. The use of paper shredders is a common practice in businesses and organizations to protect sensitive information and maintain confidentiality.
 ***
 # History of paper shredder??
 Adolf Ehinger's paper shredder, based on a hand-crank pasta maker, was the first to be manufactured in 1935 in Germany. Supposedly he created a shredding machine to shred his anti-Nazi leaflets to avoid the inquiries of the authorities.
