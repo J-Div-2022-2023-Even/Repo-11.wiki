@@ -41,27 +41,27 @@ https://youtu.be/NAhEc6iEmNk
 # The top four shredder types :- 
 As well as speed and capacity, the other feature you should think about when buying your shredder is the type of cut. Here are the four main types of shredders, depending on the level of security you require.
 
-1. ###Strip cut shredders. These cut documents into strips, providing basic document security.
+1. ### Strip cut shredders. These cut documents into strips, providing basic document security.
 
-2. ###Cross cut shredders. These are the best shredder for home and office use, slicing documents in two directions to make them more difficult to re- 
+2. ### Cross cut shredders. These are the best shredder for home and office use, slicing documents in two directions to make them more difficult to re- 
    assemble and read.
 
-3. ###Micro cut shredders. These are similar to a cross cut shredder, but with a more thorough shred. They do as their name suggests – cut up pieces 
+3. ### Micro cut shredders. These are similar to a cross cut shredder, but with a more thorough shred. They do as their name suggests – cut up pieces 
    into 
    tiny diamonds that look like confetti.
 
-4. ###Crypto cut shredders. If you have incredibly sensitive documents that need shredding to smithereens, these machines will take paper down to 
+4. ### Crypto cut shredders. If you have incredibly sensitive documents that need shredding to smithereens, these machines will take paper down to 
    almost 
    dust
 ***
 
 ###For individual or family shredding, the most useful shredder will be a smaller model. However, if you start upping the amount you’re getting rid of, you’ll have to empty the bin a lot. If you have an idea of quantity, you can decide on the right shredder for home use.
 
-1. ###Compact shredder. These personal shredders destroy about 50 sheets a day. The best compact shredder is one you can store away when not in use. 
+1. ### Compact shredder. These personal shredders destroy about 50 sheets a day. The best compact shredder is one you can store away when not in use. 
    The 
    only disadvantage of these shredders is their removable lid, which means emptying can get a little messy.
 
-2. ###Desk side shredder. Getting a shredder that can destroy about 100 sheets per day (and can shred 10 sheets at a time) is your best bet. These 
+2. ### Desk side shredder. Getting a shredder that can destroy about 100 sheets per day (and can shred 10 sheets at a time) is your best bet. These 
    typically have a handy door to empty the shreds, rather than a removable lid.
 
 ### Here is the information about paper shredder that how many particles should the paper be shredded!!
