@@ -82,7 +82,7 @@ P-7 | 15,000 particles | Highest level of precaution – strictly confidential d
 
 
 
-# What all components & sub-components are needed for atomistic paper shredder ?
+# What all components & sub-components are needed for atomistic paper shredder ??
 1. Motor:- 
 
    This is the primary power source that drives the shredder's blades.
