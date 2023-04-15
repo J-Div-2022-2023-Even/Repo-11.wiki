@@ -1,7 +1,7 @@
 # What is a paper shredder??
 A machine or other device for shredding.
 ***
-# History of paper shredder!?
+# History of paper shredder??
 Adolf Ehinger's paper shredder, based on a hand-crank pasta maker, was the first to be manufactured in 1935 in Germany. Supposedly he created a shredding machine to shred his anti-Nazi leaflets to avoid the inquiries of the authorities.
 ***
 # What is the purpose of using paper shredder??
