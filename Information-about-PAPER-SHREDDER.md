@@ -114,7 +114,7 @@ P-7 | 15,000 particles | Highest level of precaution – strictly confidential d
 
     This component provides the user with control over the shredder's operation, and may include buttons, switches, or a touch screen interface.
 ***
-# What safety features should my shredder have?
+# What safety features should my shredder have??
 Alongside the performance and security rating of your shredder, you’ll also want to make sure you’re purchasing a safe model. Here are a few of the key features to look out for when purchasing a shredder.
 
 1.Auto-start/stop. This feature means that as soon as you feed paper into the shredder, it will begin to cut it into strips. For auto-stop, as soon as 
