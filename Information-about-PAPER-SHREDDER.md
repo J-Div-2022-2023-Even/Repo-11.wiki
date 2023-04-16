@@ -5,6 +5,13 @@ A paper shredder is a mechanical device used to cut paper into small strips or c
 In 1909, an American entrepreneur named Abbot Augustus Low filed a patent application in 1909 for a "waste-paper receptacle", believed to be the first paper shredder. Low was a great inventor in his day, owning many patents. However, Low passed away shortly after registering for his 1909 patent, and thus his idea was never manufactured during his lifetime.
 
 A couple of decades later, Adolf Ehinger manufactured his own version of the paper shredder in Germany. Ehinger’s original model was a hand-crank, similar to those of pasta maker machines. In 1940, this model later was upgraded to include an electric motor.
+
+![IMG-20230416-WA0001](https://user-images.githubusercontent.com/130586744/232274710-4d4e9246-d5d0-459d-a452-9cd94d31979e.jpg)
+![IMG-20230416-WA0002](https://user-images.githubusercontent.com/130586744/232274754-449c3dcc-4dd0-4784-b860-427f5c762695.jpg)
+![IMG-20230416-WA0003](https://user-images.githubusercontent.com/130586744/232274811-eb925af6-de5f-47e9-a513-c16de983502b.jpg)
+![IMG-20230416-WA0004](https://user-images.githubusercontent.com/130586744/232274824-e56756aa-5803-4109-963b-53b6028bb966.jpg)
+
+
 ***
 # What is the purpose of using paper shredder??
 A shredder, shredding machine or document shredder is a mechanical device for cutting paper and other media which contain information into fragments so small that the information can no longer be retrieved. How to use a shredder? The ultimate aim is the secure destruction of sensitive personal or business data.
