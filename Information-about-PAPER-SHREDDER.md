@@ -89,7 +89,7 @@ P-5 | 2,000 particles | Highly confidential documents – virtually impossible t
 P-6 | 6,000 particles | Highly secure documents – i.e. government/federal information
 P-7 | 15,000 particles | Highest level of precaution – strictly confidential documents
 
-
+***
 
 # What all components & sub-components are needed for atomistic paper shredder ??
 1. Motor:- 
