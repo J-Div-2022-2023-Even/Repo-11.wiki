@@ -1,4 +1,3 @@
-# TEAM INFORMATION :-
 
 SL.NO. | ROLL NO | NAME | USN | PHONE NUMBER |
 -- | -- | -- | -- | -- |
