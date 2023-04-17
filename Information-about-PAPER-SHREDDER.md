@@ -22,27 +22,27 @@ A paper shredder use a 2x rutting blade to achieve the desired paper cutting. Th
 https://youtu.be/NAhEc6iEmNk
 ***
 # Why every business should have a paper shredder??
-1.  Protection :-  
+1.### Protection :-  
       You never be too safe when it comes to your personal  information. Physical documents can leave your business, employees and customers vulnerable 
       towards identity theft. Before you dispose of sensitive documents with important information in the recycle bin, it is recommended to shred the 
       documents.
 
 
-2.  Eco-Friendly :- 
+2.### Eco-Friendly :- 
 
      Shredding paper reduces the volume of paper waste. Shredded paper tends to take up less volume in your paper recycle as much, compost or packing m   
      material, reducing waste.
 
-3. Organization :- 
+3.### Organization :- 
 
      Minimize paper clutter in your office! By shredding paper regularly, you keep this clutter on your desk or in cabinets to a minimum. Many 
      documents are more secure being stored digitally.
 
-4. Peace Of Mind :- 
+4.### Peace Of Mind :- 
 
     Having an on site shredder can add confidence that documents are in fact being shredded and information is being disposed of properly.
 
-5. Cost-Effective :- 
+5.### Cost-Effective :- 
 
     Paper shredders are an inexpensive way to protect your business from data theft and protect yourself from potential legal fees.
 ***
@@ -92,34 +92,34 @@ P-7 | 15,000 particles | Highest level of precaution – strictly confidential d
 ***
 
 # What all components & sub-components are needed for atomistic paper shredder ??
-1. Motor:- 
+1.### Motor:- 
 
    This is the primary power source that drives the shredder's blades.
 
 
-2. Blades:- 
+2.### Blades:- 
 
    The blades are the primary cutting components that physically shred the paper into small particles.
 
 
-3. Paper feed mechanism:-
+3.### Paper feed mechanism:-
 
    This component is responsible for feeding paper into the shredder's blades. It typically consists of a slot or opening where the paper is inserted, 
    and a set of rollers or gears that pull the paper into the shredding mechanism.
 
 
-4. Shredding mechanism:-
+4.### Shredding mechanism:-
 
    This component houses the shredder's blades and controls their movement. It also contains the receptacle where shredded paper is collected.
 
 
-5. Power supply:-
+5.### Power supply:-
 
    This component provides power to the motor and other components. It may be built-in or external, and may be powered by batteries or a standard 
    electrical outlet.
 
 
-6. User interface:-
+6.### User interface:-
 
     This component provides the user with control over the shredder's operation, and may include buttons, switches, or a touch screen interface.
 ***
