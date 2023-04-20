@@ -1,0 +1,3 @@
+# 1
+
+Design a semi-automatic paper shredder, it should be portable and use-friendly. Shredder must not exceed the size of 2x2x2 feet, budget to build should not exceed Rs.5000 and it should cut paper into 10 to 12 strips by using of 2 motors. Shredder should indicate the user while motors are on, shape of paper after shredding should be strip, it should have collector to collect shredded paper and it should have reverse mechanism if motors get stuck. 
