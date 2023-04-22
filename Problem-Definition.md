@@ -25,14 +25,15 @@ No.  | Questions | Answers | Objectives | Constriants | Functions
 
 Sl.No | Objectives
 -- | --
-01 | Machine should be Semi-automatic.
+01 | Machine should cut only paper.
 02 | Machine should be portable.
 03 | Machine should be black.
 04 | Machine should be User-friendly.
+05 | Machine should have DC motor.
 
 ### Problem definition version 1.1 :-
 
-Design a semi-automatic paper shredder, which is able to do cutting process, it should be portable and user-friendly.
+Design a paper shredder, which is able to cut only paper, it should be portable and user-friendly and it should have DC motor.
 
 # Constraints
 
@@ -46,15 +47,18 @@ Sl.No | Constraints
 
 ### Problem definition version 1.2 :-
 
-Design a semi-automatic paper shredder, which is able to do cutting process, it should be portable and user-friendly. Shredder must not exceed the volume of 2 cubic feets , should be able to cut atleast 10 to 12 strips, budget to build should not exceed Rs.5000 ,it should have less than 4 motors and it should complete within 4 months.
+Design a paper shredder, which is able to cut only paper, it should be portable and user-friendly and it should have DC motor. Shredder must not exceed the volume of 2 cubic feets , should be able to cut atleast 10 to 12 strips, budget to build should not exceed Rs.5000 ,it should have less than 4 motors and it should complete within 4 months.
 
 # Functions
 
 Sl.No | Functions
 -- | --
-01 | Cap the Bottle.
-02 | Capping is done clean and tightly to ensure safety.
-03 | indicate that process has been completed to the user
-04 | Detect the level of liquid in the bottle
-05 | Detect the bottle
-06 | Hold Bottle
+01 | On/off button and mobile app.
+02 | A rack/support to go paper in. 
+03 | A sensor to sense the paper and start the machine.
+04 | A indication that the machine is start with red light.
+05 | A indication that the shredding is over.
+06 | A waste basket to fill the waste.
+07 | A security system like password.
+08 | A indication when basket is full.
+09 | A reverse mechanism if something gets stuck. 
