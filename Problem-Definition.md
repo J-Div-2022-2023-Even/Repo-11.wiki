@@ -21,7 +21,14 @@ No.  | Questions | Answers | Objectives | Constriants | Functions
 13 | Do you want protable ? | Yes | yes |   |  
 14 | Do you want any mechanism if moter is stuck ? | yes,reverse mechanism of moters. |   |   | yes
 
-<!--EndFragment-->
-</body>
-</html>
+# Objectives
+
+Sl.No | Objectives
+-- | --
+01 | Machine should be Semi-automatic.
+02 | Machine should be portable.
+03 | Machine should be black.
+04 | Machine should have DC motor.
+
+### Problem definition version 1.1 :-
 
