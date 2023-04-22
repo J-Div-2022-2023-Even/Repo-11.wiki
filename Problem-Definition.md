@@ -47,3 +47,14 @@ Sl.No | Constraints
 ### Problem definition version 1.2 :-
 
 Design a semi-automatic paper shredder, which is able to do cutting process, it should be portable and user-friendly. Shredder must not exceed the volume of 2 cubic feets , should be able to cut atleast 10 to 12 strips, budget to build should not exceed Rs.5000 ,it should have less than 4 motors and it should complete within 4 months.
+
+# Functions
+
+Sl.No | Functions
+-- | --
+01 | Cap the Bottle.
+02 | Capping is done clean and tightly to ensure safety.
+03 | indicate that process has been completed to the user
+04 | Detect the level of liquid in the bottle
+05 | Detect the bottle
+06 | Hold Bottle
