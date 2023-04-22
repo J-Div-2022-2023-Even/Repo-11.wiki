@@ -44,3 +44,6 @@ Sl.No | Constraints
 04 | Number of motors should be less than 4.
 05 | Time given to complete the task is 3 to 4 months.
 
+### Problem definition version 1.2 :-
+
+Design a semi-automatic paper shredder, which is able to do cutting process, it should be portable and user-friendly. Shredder must not exceed the volume of 2 cubic feets , should be able to cut atleast 10 to 12 strips, budget to build should not exceed Rs.5000 ,it should have less than 4 motors and it should complete within 4 months.
