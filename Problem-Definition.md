@@ -28,7 +28,19 @@ Sl.No | Objectives
 01 | Machine should be Semi-automatic.
 02 | Machine should be portable.
 03 | Machine should be black.
-04 | Machine should have DC motor.
+04 | Machine should be User-friendly.
 
-### Problem definition version 1.1 :
+### Problem definition version 1.1 :-
+
+Design a semi-automatic paper shredder, which is able to do cutting process, it should be portable and user-friendly.
+
+# Constraints
+
+Sl.No | Constraints
+-- | --
+01 | Dimensions less than 2 cubic ft.
+02 | Cost of the machine should be within Rs-4500 to Rs-5000.
+03 | Number of strips 10 to 12.
+04 | Number of motors should be less than 4.
+05 | Time given to complete the task is 3 to 4 months.
 
