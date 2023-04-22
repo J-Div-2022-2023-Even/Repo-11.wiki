@@ -30,5 +30,5 @@ Sl.No | Objectives
 03 | Machine should be black.
 04 | Machine should have DC motor.
 
-### Problem definition version 1.1 :-
+### Problem definition version 1.1 :
 
