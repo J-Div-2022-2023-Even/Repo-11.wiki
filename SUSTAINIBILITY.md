@@ -1,60 +1,3 @@
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/DELL/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/DELL/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{text-align:center;}
--->
-</style>
-</head>
-
-<body link="#0563C1" vlink="#954F72">
-
-
-
   | Specifications as per   BOM |   | Quantity | Total | Unit Embodied   energy | Total embodied energy
 -- | -- | -- | -- | -- | -- | --
 Consumables | Length | Width | Thick | Volume | Weight |   | Volume(m^3) | Weight(kg) | MJ/m^3 | MJ/kg | MJ
@@ -73,8 +16,5 @@ Nut and bolts | 0.02 m | 0.005 m |   |   | 0.035 kg | 48 |   | 1.68 kg |   |
 Nut and bolts | 0.015 m | 0.003 m |   |   | 0.025 kg | 2 |   | 0.05 kg |   |   |  
 Nut and bolts | 0.015 m | 0.004 m |   |   | 0.025 kg | 30 |   | 0.75 kg |   |   |  
 
+![WhatsApp Image 2023-07-13 at 11 27 01](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130586744/789782b5-92d3-4a1d-9037-dc9feef292eb)
 
-
-</body>
-
-</html>
