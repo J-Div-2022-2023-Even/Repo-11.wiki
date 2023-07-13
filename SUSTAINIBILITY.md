@@ -1,8 +1,12 @@
 
 
-![table emb](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130742087/595126f8-58b8-4170-b157-936cbffd94d4)  
+![table emb](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130742087/595126f8-58b8-4170-b157-936cbffd94d4) 
+
+ 
 
 Total energy consumed=0.9342+4.276+0.7218+5.459+11.80+2.2766+0.36+0.39312+0.862+0.9022=27.22MJ
+
+
 
   
 ![IMG-20230713-WA0010](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130586744/22a3e0e9-7689-49e7-8974-7ab9ee75b378)
