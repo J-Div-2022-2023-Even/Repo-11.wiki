@@ -15,4 +15,18 @@
 
 ![IMG-20230713-WA0011](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130586744/89bfe157-a999-4ab8-b66f-b1764442f108)
 
-![IMG-20230713-WA0009](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130586744/a38631dc-6158-43d7-b38c-72bd9b656f1d)
+![IMG-20230713-WA0009](https://github.com/J-Div-2022-2023-Even/Repo-11/assets/130586744/a38631dc-6158-43d7-b38c-72bd9b656f1d)   
+
+
+**ALTERNATIVES**
+
+Objects | Alternatives
+-- | --
+Foam Board | Wooden plank
+Nylon rod | Wooden Shaft
+Acrylic Sheet | Plexi Glass
+
+Volume=density*mass
+
+
+
